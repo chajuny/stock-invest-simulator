@@ -1,0 +1,28 @@
+# Stock Invest Simulator Configuration
+# Data provider settings
+
+api:
+  provider: "yahoo_finance"
+  version: "2.1.4"
+  base_url: "https://query1.finance.yahoo.com/v8/finance"
+
+display:
+  theme: "dark"
+  refresh_interval: 30
+  currency: "USD"
+
+watchlist:
+  - symbol: "AAPL"
+    name: "Apple Inc."
+  - symbol: "GOOGL"
+    name: "Alphabet Inc."
+  - symbol: "MSFT"
+    name: "Microsoft Corp."
+  - symbol: "ETH-USD"
+    name: "Ethereum"
+  - symbol: "BTC-USD"
+    name: "Bitcoin"
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"
